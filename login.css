@@ -1,0 +1,41 @@
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  height: 120px;
+}
+
+header img {
+  position: absolute;
+  left: 0;
+  height: 120px;
+  width: 15%;
+  object-fit: contain;
+}
+
+h2 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+  background-image: url("Black SUV.jpeg");
+  background-size: 100% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100%;
+  margin: 0;
+  background-attachment: scroll;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.Buttons {
+  height: 50px;
+  font-size: 20px;
+  background-color: transparent;
+  color: white;
+  border: none;
+}
